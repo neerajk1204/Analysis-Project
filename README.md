@@ -65,10 +65,5 @@ The project successfully maps out the baseline for social media engagement. Futu
 
 ---
 
-### How to use this for your GitHub README:
-
-1. Save the content above as `README.md` in your repository.
-2. Add a folder named `images` and save the plots generated in your notebook (like the distribution histogram).
-3. Link those images in the `Visualizations` section using: `![alt text](images/plot_name.png)`.
 
 
